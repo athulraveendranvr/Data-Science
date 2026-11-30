@@ -1,0 +1,1 @@
+Important: These projects depend on external resources, including Haar Cascade XML files, images, and video files. Ensure all required resources are downloaded and maintained in their respective directory paths before executing the notebooks.
